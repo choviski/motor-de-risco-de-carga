@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Enums;
+
+enum CargoTypesEnum: string
+{
+    case SENSITIVE_ELECTRONICS = 'SENSITIVE_ELECTRONICS';
+    case PERISHABLE_FOODS = 'PERISHABLE_FOODS';
+    case HAZARDOUS_CHEMICALS = 'HAZARDOUS_CHEMICALS';
+    case GENERAL_DRY_CARGO = 'GENERAL_DRY_CARGO';
+    case AUTOMOTIVE = 'AUTOMOTIVE';
+}
